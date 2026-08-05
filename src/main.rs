@@ -1,6 +1,9 @@
+// #region imports
 use resonate::prelude::*;
 use serde::{Deserialize, Serialize};
+// #endregion
 
+// #region types
 /// Input for a single work item.
 #[derive(Serialize, Deserialize, Clone)]
 struct WorkItem {
@@ -14,7 +17,9 @@ struct WorkResult {
     id: u32,
     output: String,
 }
+// #endregion
 
+// #region workflow
 /// Fan-out/fan-in workflow.
 ///
 /// Spawns three leaf functions in parallel using `.spawn()`,
@@ -46,6 +51,7 @@ async fn process_item(item: WorkItem) -> Result<WorkResult> {
         output,
     })
 }
+// #endregion
 
 #[tokio::main]
 async fn main() {
