@@ -5,6 +5,6 @@ edition = "2021"
 license = "Apache-2.0"
 
 [dependencies]
-resonate = { package = "resonate-sdk", version = "0.5" }
+resonate = { package = "resonate-sdk", version = "0.6.0" }
 tokio = { version = "1", features = ["full"] }
 serde = { version = "1", features = ["derive"] }
